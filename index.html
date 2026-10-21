@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMCA Vision</title>
+<meta name="description" content="EMCA Vision: a Mac app for ethnomethodological and conversation analytic research on video. Participants, gaze, formations, turns and transcripts on one timeline, all on your own computer.">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<style>
+:root{--paper:#f5f4f0;--card:#fff;--ink:#252c30;--muted:#5d676b;--line:#dfe2dc;--accent:#246558;--accent-ink:#fff;--soft:#e8efe9;--code:#eef0ec}
+@media (prefers-color-scheme:dark){:root{--paper:#15191b;--card:#1d2326;--ink:#e6e9e6;--muted:#a2acaa;--line:#2f3739;--accent:#73c7b0;--accent-ink:#10201b;--soft:#1f2b28;--code:#232a2c}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:18px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.12em;text-decoration:none;color:var(--ink);font-size:14px}
+.brand img{width:30px;height:30px}
+nav{margin-left:auto;display:flex;gap:18px;font-size:15px}
+nav a{color:var(--muted);text-decoration:none}nav a:hover{color:var(--ink)}
+.hero{padding:64px 0 36px}
+.eyebrow{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:13px;font-weight:600;margin:0 0 10px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+h2{font-size:30px;line-height:1.2;margin:0 0 14px;letter-spacing:-.01em}
+h3{font-size:18px;margin:0 0 6px}
+.lead{font-size:20px;color:var(--muted);max-width:720px;margin:0 0 26px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.meta{font-size:14px;color:var(--muted)}
+.doi{display:inline-flex;font:600 13px/1 system-ui;border-radius:6px;overflow:hidden;text-decoration:none;border:1px solid var(--line)}
+.doi[hidden]{display:none}.doi span{padding:6px 8px}.doi span:first-child{background:#555;color:#fff}.doi span:last-child{background:#2f7bbf;color:#fff}
+.shot{margin:34px 0 0;border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 18px 50px rgba(20,40,50,.14);background:var(--card)}
+.shot img{display:block;width:100%;height:auto}
+.caption{font-size:14px;color:var(--muted);margin:8px 2px 0}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;margin:38px 0}
+.feature:nth-child(even) .text{order:2}
+.feature img{width:100%;border-radius:12px;border:1px solid var(--line)}
+.feature p{color:var(--muted)}
+.note{background:var(--soft);border-radius:14px;padding:20px 22px}
+.note p{margin:0}
+ol.steps{padding-left:22px}ol.steps li{margin:6px 0}
+pre{background:var(--code);border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:13.5px;line-height:1.5}
+code{font:13.5px ui-monospace,SFMono-Regular,Menlo,monospace}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.person h3{margin-bottom:2px}.person p{margin:0;color:var(--muted);font-size:15px}
+footer{padding:30px 0 50px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media (max-width:760px){nav{display:none}.feature{grid-template-columns:1fr}.feature:nth-child(even) .text{order:0}.hero{padding-top:40px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#"><img src="images/icon.svg" alt="">EMCA VISION</a>
+  <nav><a href="#features">Features</a><a href="#approach">Approach</a><a href="#download">Download</a><a href="#cite">Cite</a><a href="#team">Team</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <p class="eyebrow">Video analysis for EMCA research</p>
+  <h1>See who looks where, who speaks, and how they stand, on one timeline.</h1>
+  <p class="lead">EMCA Vision is a Mac app for ethnomethodological and conversation analytic research on video.
+    It finds the participants in a recording, maps their positions, formations and gaze, and lines them up with
+    your transcript, so you can return to a moment and follow an interaction across talk, gaze and space.
+    Everything runs on your own computer.</p>
+  <div class="actions">
+    <a class="btn primary" href="https://github.com/codeslayer84/emca-vision/releases/latest/download/EMCA-Vision.dmg">Download for Mac</a>
+    <a class="btn" href="#cite">How to cite</a>
+    <!-- DOI badge: filled in when the Zenodo record exists -->
+    <a class="doi" id="doi" href="#cite" hidden><span>DOI</span><span id="doiText"></span></a>
+  </div>
+  <p class="meta" id="version">macOS on Apple silicon · free · MIT licence</p>
+  <figure class="shot"><img src="images/lego-360.jpg" alt="The EMCA Vision workspace with a 360 degree recording of a room: nine people outlined and labelled, the transcript beside it" width="1600" height="1080"></figure>
+  <p class="caption">The LEGO building task from DOTE's demo project: five cameras, three of them 360°, every person found and followed, and the Jeffersonian transcript beside the video.</p>
+</div>
+
+<section id="features"><div class="wrap">
+  <p class="eyebrow">What it does</p>
+  <h2>Talk, gaze and space, lined up</h2>
+  <figure class="shot" style="margin-top:18px"><img src="images/lego-workspace.jpg" alt="The workspace on a flat camera: three participants building with LEGO at a table, outlined, with the transcript beside" width="1600" height="1080" loading="lazy"></figure>
+  <div class="feature">
+    <div class="text"><h3>Participants, followed through the recording</h3>
+      <p>Body and face points for every person in one or more cameras, including 360° video. People are matched across cameras and moments, and you can merge, remove or add participants by hand. Everything else builds on these labels.</p></div>
+    <img src="images/lego-participants.jpg" alt="Participant pictures with merge and remove controls" loading="lazy">
+  </div>
+  <div class="feature">
+    <div class="text"><h3>Turns, and who speaks</h3>
+      <p>Import a DOTE transcript, subtitles or a speech recogniser's output. Link speakers to participants (MuVAP, an audio-visual speaker model, suggests the links by watching faces and listening), see turns, pauses, gaps and lapses, and where the speaker looked as the next speaker took over.</p></div>
+    <img src="images/lego-turns.jpg" alt="The Turns timeline: speaker rows, pauses, gaps and the likelihood of a change of speaker" loading="lazy">
+  </div>
+  <div class="feature">
+    <div class="text"><h3>Floor plan and F-formations</h3>
+      <p>The participants seen from above, with their orientation, the groups they form around a shared space (vis-à-vis, L-shape, side-by-side, circle) and how these change over time.</p></div>
+    <img src="images/lego-floor-plan.jpg" alt="Floor plan from above with two groups in semi-circles and the cameras" loading="lazy">
+  </div>
+  <div class="feature">
+    <div class="text"><h3>Gaze, smiles and laughter</h3>
+      <p>Head direction for every participant, mutual gaze, what or whom they look at, and moments of smiling and laughing, as candidates on a timeline.</p></div>
+    <img src="images/lego-gaze.jpg" alt="Gaze and face timeline" loading="lazy">
+  </div>
+  <div class="feature">
+    <div class="text"><h3>Transcripts, drafts and comparisons</h3>
+      <p>Keep several transcripts of a recording, sync them to the video by sound or by ear, and compare two side by side. A draft transcript can be made with Whisper and MuVAP and exported to DOTE to correct.</p></div>
+    <img src="images/lego-transcript.jpg" alt="Transcript panel in DOTE's style with Jeffersonian symbols, pauses and actions" loading="lazy">
+  </div>
+  <div class="grid" style="margin-top:20px">
+    <div class="card"><h3>Projects you can share</h3><p>Save your place, transcript and analysis as a project, export it to a colleague, and reconnect the video on their Mac. Every change can be undone.</p></div>
+    <div class="card"><h3>Boards and objects</h3><p>Whiteboards and other shared surfaces, walk-ups and pointing at them, and objects people pick up, show and hand over.</p></div>
+    <div class="card"><h3>Private by design</h3><p>Recordings never leave your computer. The analysis models are downloaded once, from their publishers, and checked before use.</p></div>
+  </div>
+</div></section>
+
+<section id="approach"><div class="wrap">
+  <p class="eyebrow">Approach</p>
+  <h2>Candidates, not findings</h2>
+  <div class="note"><p>EMCA Vision does not do the analysis. It proposes candidates: moments where gaze shifts, formations change or the floor passes to someone else, so that the analyst can find, compare and return to them faster. Every proposal is marked as exploratory and unverified until you have reviewed it, and the review is kept and can be exported. The rules behind each candidate are written down in plain language, with the thresholds used.</p></div>
+</div></section>
+
+<section id="download"><div class="wrap">
+  <p class="eyebrow">Download</p>
+  <h2>Get started</h2>
+  <ol class="steps">
+    <li><a href="https://github.com/codeslayer84/emca-vision/releases/latest/download/EMCA-Vision.dmg">Download the app</a> (a disk image, about 400 MB) and drag <b>EMCA Vision</b> to Applications.</li>
+    <li>The first time, right-click the app and choose <b>Open</b> (it is not yet notarised by Apple).</li>
+    <li>Under <b>Analysis tools</b>, download the models you need. Shared projects open without them.</li>
+    <li>Open a recording (one video, a 360° video, or several cameras), or a project someone has shared with you.</li>
+  </ol>
+  <p class="meta">Requires macOS 26 on a Mac with Apple silicon. Earlier versions: <a href="https://github.com/codeslayer84/emca-vision/releases">all releases</a>.</p>
+</div></section>
+
+<section id="cite"><div class="wrap">
+  <p class="eyebrow">Cite</p>
+  <h2>How to cite EMCA Vision</h2>
+  <p id="citeText">Davidsen, J., &amp; Paulsen, L. (2026). <i>EMCA Vision</i> (Version <span class="v">0.8</span>) [Computer software]. Aalborg University.<span id="citeDoi"></span></p>
+  <pre><code id="bibtex">@software{davidsen_paulsen_emca_vision,
+  author    = {Davidsen, Jacob and Paulsen, Lucas},
+  title     = {EMCA Vision},
+  year      = {2026},
+  publisher = {Aalborg University},
+  url       = {https://codeslayer84.github.io/emca-vision/}
+}</code></pre>
+</div></section>
+
+<section id="team"><div class="wrap">
+  <p class="eyebrow">Team</p>
+  <h2>Who makes it</h2>
+  <div class="people">
+    <div class="card person"><h3>Jacob Davidsen</h3><p>Aalborg University</p><p><a href="https://orcid.org/0000-0002-5240-9452">ORCID 0000-0002-5240-9452</a></p></div>
+    <div class="card person"><h3>Lucas Paulsen</h3><p>Aalborg University</p><p><a href="https://orcid.org/0000-0002-1504-8299">ORCID 0000-0002-1504-8299</a></p></div>
+  </div>
+  <p class="meta" style="margin-top:18px">The app builds on open models and tools, among them RTMW whole-body pose, OSNet, OWLv2, CLIP, MuVAP (Qi et al., Interspeech 2026), Whisper, pyannote and WeSpeaker, each under its own licence.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  EMCA Vision · MIT licence · The source code is available on request · Screenshots: the LEGO building task from DOTE's demo project, shown with the participants' consent.
+</div></footer>
+
+<script>
+// Filled in once: the Zenodo concept DOI (always the latest version) and the current version.
+const DOI = '';         // e.g. '10.5281/zenodo.1234567'
+const VERSION = '0.8';
+document.querySelectorAll('.v').forEach(e => e.textContent = VERSION);
+if (DOI) {
+  const url = 'https://doi.org/' + DOI;
+  const badge = document.getElementById('doi');
+  badge.hidden = false; badge.href = url; document.getElementById('doiText').textContent = DOI;
+  document.getElementById('citeDoi').innerHTML = ' <a href="' + url + '">' + url + '</a>';
+  const bib = document.getElementById('bibtex');
+  bib.textContent = bib.textContent.replace('  url       =', '  doi       = {' + DOI + '},\n  url       =');
+}
+</script>
+</body>
+</html>
